@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "StudyAssistant\\BE.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FE\\",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]

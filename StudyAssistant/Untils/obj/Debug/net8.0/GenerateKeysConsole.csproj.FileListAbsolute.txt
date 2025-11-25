@@ -1,0 +1,14 @@
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\bin\Debug\net8.0\GenerateKeysConsole.exe
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\bin\Debug\net8.0\GenerateKeysConsole.deps.json
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\bin\Debug\net8.0\GenerateKeysConsole.runtimeconfig.json
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\bin\Debug\net8.0\GenerateKeysConsole.dll
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\bin\Debug\net8.0\GenerateKeysConsole.pdb
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\obj\Debug\net8.0\GenerateKeysConsole.GeneratedMSBuildEditorConfig.editorconfig
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\obj\Debug\net8.0\GenerateKeysConsole.AssemblyInfoInputs.cache
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\obj\Debug\net8.0\GenerateKeysConsole.AssemblyInfo.cs
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\obj\Debug\net8.0\GenerateKeysConsole.csproj.CoreCompileInputs.cache
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\obj\Debug\net8.0\GenerateKeysConsole.dll
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\obj\Debug\net8.0\refint\GenerateKeysConsole.dll
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\obj\Debug\net8.0\GenerateKeysConsole.pdb
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\obj\Debug\net8.0\GenerateKeysConsole.genruntimeconfig.cache
+D:\DH FPT\2025\Fall 2025\FPT SOFTWARE\Project OJT - Main\tasktalk\StudyAssistant\Untils\obj\Debug\net8.0\ref\GenerateKeysConsole.dll

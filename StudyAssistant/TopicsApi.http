@@ -1,0 +1,64 @@
+### Topics API Testing
+
+@baseUrl = https://localhost:7186
+@jwt = YOUR_JWT_TOKEN_HERE
+
+### 1. Get topics by course ID
+GET {{baseUrl}}/api/Topics/by-course/1
+Authorization: Bearer {{jwt}}
+
+### 2. Get topic by ID
+GET {{baseUrl}}/api/Topics/1
+Authorization: Bearer {{jwt}}
+
+### 3. Create a new topic
+POST {{baseUrl}}/api/Topics
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{
+  "courseId": 1,
+  "parentTopicId": null,
+  "title": "Introduction to Programming",
+  "description": "Basic programming concepts",
+  "content": "This topic covers variables, data types, and basic syntax.",
+  "orderIndex": 1,
+  "estimatedTimeMinutes": 60
+}
+
+### 4. Create a child topic
+POST {{baseUrl}}/api/Topics
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{
+  "courseId": 1,
+  "parentTopicId": 1,
+  "title": "Variables and Data Types",
+  "description": "Understanding variables",
+  "content": "Learn about different data types and how to declare variables.",
+  "orderIndex": 1,
+  "estimatedTimeMinutes": 30
+}
+
+### 5. Update a topic
+PUT {{baseUrl}}/api/Topics/1
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{
+  "title": "Updated Topic Title",
+  "description": "Updated description",
+  "content": "Updated content for the topic.",
+  "orderIndex": 2,
+  "estimatedTimeMinutes": 45,
+  "isCompleted": false
+}
+
+### 6. Mark topic as completed
+POST {{baseUrl}}/api/Topics/1/complete
+Authorization: Bearer {{jwt}}
+
+### 7. Delete a topic
+DELETE {{baseUrl}}/api/Topics/2
+Authorization: Bearer {{jwt}}
